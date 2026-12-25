@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Keyboard Light
+Comment=Change the keyboard colour and brightness
+Exec=/usr/local/bin/kbd-rgb
+Icon=input-keyboard
+Categories=Settings;HardwareSettings;
+Keywords=rgb;keyboard;backlight;clevo;
