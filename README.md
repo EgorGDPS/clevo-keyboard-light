@@ -4,6 +4,8 @@ A small GTK app for Linux that sets the colour and brightness of the RGB
 keyboard on Clevo-based laptops. It has an on/off switch, a brightness slider,
 a colour picker and nine presets, and restores your last colour at login.
 
+<img src="screenshot.png" width="400" alt="Keyboard Light window with a light switch, brightness slider, colour button and colour presets">
+
 ## Compatibility
 
 Tested on one machine only: a Monster Abra A5 V17.3 (Intel 11th gen) running
